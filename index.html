@@ -2,10 +2,24 @@
 <html lang="en-IN">
 <head>
 <meta charset="utf-8">
-<title>Dimpy Tour & Travels</title>
+<title>Tempo Traveller on Rent in Rewari and Bhiwadi | Dimpy Tour &amp; Travels</title>
 <meta name="claude:search" content="Business website for Dimpy Tour & Travels, a tempo traveller rental specialist for tourist trips. Visitors pick a pickup city, destination, dates and a 12, 15, 20 or 26 seater, and send the enquiry on WhatsApp or call. Sections show 13 and 15 seater Maharaja travellers and numbered seat plans. A gallery and a Maharaja slideshow show real photos. Marigold yellow and navy landing page with drawn travellers on a road. Also: tempo traveller booking page, Google Ads landing page.">
 <meta name="description" content="Book a full tempo traveller for your tour: 12, 15, 20 and 26 seater, plus 13 and 15 seater Maharaja. All new 2025 and 2026 models, fully AC, with driver. Pickup from Rewari, Bhiwadi, Dharuhera, Bawal, Neemrana, Narnaul, Pataudi, Bilaspur and Tauru to all over India. Best rate guaranteed.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" type="image/png" sizes="192x192" href="favicon.png">
+<link rel="apple-touch-icon" href="favicon.png">
+<link rel="canonical" href="https://dimpytravels.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Dimpy Tour &amp; Travels">
+<meta property="og:title" content="Tempo traveller on rent | Dimpy Tour &amp; Travels">
+<meta property="og:description" content="12, 15, 20 and 26 seater AC tempo travellers with driver. Full vehicle booking for tourist trips, best rate guaranteed. Rated 4.8 on Google.">
+<meta property="og:url" content="https://dimpytravels.com/">
+<meta property="og:image" content="https://dimpytravels.com/share.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="White tempo travellers of Dimpy Tour &amp; Travels in a line on the road">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#F9BC15">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -34,14 +48,18 @@ a{color:inherit}
 <style>
 header{position:sticky;top:0;z-index:5;background:#fff;padding:8px max(5vw,16px)}
 header .in{display:flex;align-items:center;gap:26px;min-height:48px}
-.logo{margin-right:auto;font-weight:800;font-size:21px;line-height:1.05;font-stretch:88%;color:var(--navy);text-decoration:none}
+.logo{display:flex;align-items:center;gap:12px;margin-right:auto;font-weight:800;font-size:21px;line-height:1.05;font-stretch:88%;color:var(--navy);text-decoration:none}
+.logo svg{flex:none;width:76px;height:33px}@media(max-width:480px){.logo{gap:9px;font-size:18px}.logo svg{width:60px;height:26px}}
+@media(max-width:350px){.logo{font-size:16px}.logo svg{width:48px;height:21px}}
+.flogo{display:inline-block;background:#fff;border-radius:6px;padding:10px 12px;margin-bottom:14px}.flogo svg{display:block;width:92px;height:40px}
+.logo span,nav a,header .btn{white-space:nowrap}header .num{margin-left:.3em}@media(max-width:480px){header .num{display:none}header .btn{padding-left:22px;padding-right:22px}}
 nav{display:flex;gap:18px}nav a{text-decoration:none;font-weight:550;padding:10px 0}nav a:hover{text-decoration:underline;text-underline-offset:5px}
-@media(max-width:1180px){nav{display:none}}
+@media(max-width:1230px){nav{display:none}}
 </style>
 <header><div class="in">
-  <a class="logo" href="#top">Dimpy Tour &amp; Travels</a>
-  <nav aria-label="Main"><a href="#features">Features</a><a href="#photos">Photos</a><a href="#seating">Seating</a><a href="#travellers">Sizes</a><a href="#destinations">Destinations</a><a href="#pickup">Pickup</a><a href="#questions">Questions</a></nav>
-  <a class="btn" data-track="call" href="tel:+919050994422">Call 90509 94422</a>
+  <a class="logo" href="#top"><svg viewBox="94 143 604 262" aria-hidden="true"><path fill="#bb271a" d="M94 143H698L647 211H552V405H471V211H94Z"/><path fill="#010062" d="M94 234H175V338H270C318 338 347 311 347 275Q347 250 329 234H421Q427 252 427 273C427 348 361 405 275 405H94Z"/></svg><span>Dimpy Tour &amp; Travels</span></a>
+  <nav aria-label="Main"><a href="#photos">Photos</a><a href="#seating">Seating</a><a href="#travellers">Sizes</a><a href="#pickup">Pickup</a><a href="#destinations">Destinations</a><a href="#reviews">Reviews</a><a href="#questions">Questions</a></nav>
+  <a class="btn" data-track="call" href="tel:+919050994422" aria-label="Call 90509 94422">Call <span class="num">90509 94422</span></a>
 </div></header>
 
 <main id="top">
@@ -100,10 +118,10 @@ input:not([type=checkbox]),select{width:100%;height:48px;padding:0 12px;border:1
   <div class="fw">
     <form id="enquiry" novalidate>
       <h2>Get the best rate for your trip</h2>
-      <p class="proof">Over 1,000 tourist trips completed</p>
+      <p class="proof">Over 1,000 tourist trips completed. Rated 4.8 on Google</p>
       <div class="f">
         <div><label for="from">Pickup from</label><select id="from"></select></div>
-        <div><label for="to">Going to</label><input id="to" list="places" placeholder="Haridwar" autocomplete="off" maxlength="80"><datalist id="places"></datalist></div>
+        <div><label for="to">Going to</label><input id="to" list="places" autocomplete="off" maxlength="80"><datalist id="places"></datalist></div>
         <div class="w" id="otherbox" hidden><label for="othercity">Your pickup city</label><input id="othercity" placeholder="Type your city name" autocomplete="address-level2" maxlength="60"></div>
         <div><label for="start">Start date</label><input id="start" type="date"></div>
         <div><label for="back">Return date</label><input id="back" type="date"></div>
@@ -277,6 +295,31 @@ input:not([type=checkbox]),select{width:100%;height:48px;padding:0 12px;border:1
 </div></section>
 
 <style>
+#booking{background:#E6EBF8}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:44px 72px}
+.towns{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:26px}
+#towns button{background:#fff;min-height:58px;padding:8px 14px;border:2px solid var(--navy);border-radius:6px;color:var(--navy)}
+#towns button:hover,#towns [aria-pressed=true]{background:var(--navy);color:#fff}
+.steps{margin-top:26px;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:44px minmax(0,1fr);gap:0 14px;padding-bottom:22px}
+.steps li::before{content:counter(s);grid-row:1/3;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--sun);color:var(--navy);font-weight:800;font-size:21px}
+.steps p{color:var(--soft)}
+@media(max-width:860px){.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:440px){.towns{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="band" id="booking"><div class="in two">
+  <div id="pickup"><h2>Pickup from your city</h2>
+    <p class="lead">Choose where your group starts.</p>
+    <div class="towns" id="towns"></div></div>
+  <div><h2>How booking works</h2>
+    <ol class="steps">
+      <li><h3>Send your trip</h3><p>Pickup, destination, dates and seater. The form takes a minute.</p></li>
+      <li><h3>Get your rate on WhatsApp</h3><p>Your quote says what is included, so you can compare it properly.</p></li>
+      <li><h3>Pay an advance to confirm</h3><p>We send a booking slip and block the traveller for your dates.</p></li>
+    </ol></div>
+</div></section>
+
+<style>
 #destinations{background:var(--sun);color:var(--navy)}
 #destinations .lead{color:var(--navy)}
 .go4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:30px 36px;margin-top:32px}
@@ -293,28 +336,31 @@ input:not([type=checkbox]),select{width:100%;height:48px;padding:0 12px;border:1
   <div class="go4" id="places4"></div>
 </div></section>
 
+<!-- GOOGLE REVIEWS: change the rating, number and date here when they change on Google. Quotes are the customers' exact words. -->
 <style>
-.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:44px 72px}
-.towns{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:26px}
-.towns button{min-height:58px;padding:8px 14px;border:2px solid var(--navy);border-radius:6px;color:var(--navy)}
-.towns button:hover,.towns [aria-pressed=true]{background:var(--navy);color:#fff}
-.steps{margin-top:26px;counter-reset:s}
-.steps li{counter-increment:s;display:grid;grid-template-columns:44px minmax(0,1fr);gap:0 14px;padding-bottom:22px}
-.steps li::before{content:counter(s);grid-row:1/3;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--sun);color:var(--navy);font-weight:800;font-size:21px}
-.steps p{color:var(--soft)}
-@media(max-width:860px){.two{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:440px){.towns{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.score{display:flex;align-items:center;gap:18px;margin:14px 0 28px}
+.score strong{flex:none;font-size:64px;line-height:1;font-weight:800;font-stretch:80%;color:var(--navy)}
+.score .st{display:flex;gap:3px;margin-bottom:4px}.score svg{width:24px;height:24px;fill:var(--ochre)}
+.revs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 36px;margin-bottom:28px}
+.revs li{border-top:2px solid var(--navy);padding-top:14px}
+.revs blockquote{margin:0 0 10px;font-size:20px;line-height:1.35;font-weight:600;color:var(--navy)}
+.revs p{color:var(--soft);line-height:1.4}.revs b{color:var(--ink)}
+.revlink{color:var(--navy);font-weight:700;text-underline-offset:4px;display:inline-block;padding:10px 0}
+@media(max-width:860px){.revs{grid-template-columns:minmax(0,1fr);gap:18px}}
 </style>
-<section class="band"><div class="in two">
-  <div id="pickup"><h2>Pickup from your city</h2>
-    <p class="lead">Choose where your group starts.</p>
-    <div class="towns" id="towns"></div></div>
-  <div><h2>How booking works</h2>
-    <ol class="steps">
-      <li><h3>Send your trip</h3><p>Pickup, destination, dates and seater. The form takes a minute.</p></li>
-      <li><h3>Get your rate on WhatsApp</h3><p>Your quote says what is included, so you can compare it properly.</p></li>
-      <li><h3>Pay an advance to confirm</h3><p>We send a booking slip and block the traveller for your dates.</p></li>
-    </ol></div>
+<section class="band" id="reviews"><div class="in">
+  <h2>What our customers say on Google</h2>
+  <div class="score"><strong>4.8</strong><div><div class="st" role="img" aria-label="4.8 out of 5 stars"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.8l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 17.9l-6.4 3.5L7 14.3l-5.3-5 7.2-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.8l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 17.9l-6.4 3.5L7 14.3l-5.3-5 7.2-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.8l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 17.9l-6.4 3.5L7 14.3l-5.3-5 7.2-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.8l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 17.9l-6.4 3.5L7 14.3l-5.3-5 7.2-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.8l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 17.9l-6.4 3.5L7 14.3l-5.3-5 7.2-.9z"/></svg></div>out of 5, from 41 Google reviews (December 2026)</div></div>
+  <ul class="revs">
+    <li><blockquote>“the driver was extremely polite and professional throughout the trip”</blockquote><p><b>Kuldeep Yadav</b><br>Family trip to Sawai Madhopur</p></li>
+    <li><blockquote>“The vehicle was extremely clean and comfortable.”</blockquote><p><b>Sarabjeet Singh</b><br>Hemkunt Sahib</p></li>
+    <li><blockquote>“So humble driver and very clean tempo”</blockquote><p><b>Niki Màndal</b><br>Kedarnath, 20 seater</p></li>
+    <li><blockquote>“I must say tempo are so much clean and proper hygiene is maintained”</blockquote><p><b>Kanak Sharma</b><br>Group of 15</p></li>
+    <li><blockquote>“20 seater seats are very comfortable and hygiene is best”</blockquote><p><b>Arpit Kansal</b><br>20 seater</p></li>
+    <li><blockquote>“Punctual and well mannered staff. Transparency in billing.”</blockquote><p><b>Darshan Kumar</b></p></li>
+  </ul>
+  <p>These are short parts of longer reviews.</p>
+  <a class="revlink" target="_blank" rel="noopener" href="https://www.google.com/maps?cid=7688702134609444081">Read all our reviews on Google</a>
 </div></section>
 
 <style>
@@ -368,7 +414,7 @@ footer summary{font-size:17px}.big{font-size:28px;font-weight:750;text-decoratio
  .bar .btn:last-child{background:#0B7A3B}header .btn{padding:8px 12px;font-size:16px;white-space:nowrap;flex:none}.f input[type=date]{padding:0 6px;font-size:16px;letter-spacing:-.03em}}
 </style>
 <footer><div class="in">
-  <div><h2>Dimpy Tour &amp; Travels</h2><p>Tempo traveller specialists for tourist trips.</p></div>
+  <div><span class="flogo"><svg viewBox="94 143 604 262" aria-hidden="true"><path fill="#bb271a" d="M94 143H698L647 211H552V405H471V211H94Z"/><path fill="#010062" d="M94 234H175V338H270C318 338 347 311 347 275Q347 250 329 234H421Q427 252 427 273C427 348 361 405 275 405H94Z"/></svg></span><h2>Dimpy Tour &amp; Travels</h2><p>Tempo traveller specialists for tourist trips.</p></div>
   <div><h3>Call or WhatsApp</h3><a class="big" data-track="call" href="tel:+919050994422">90509 94422</a><br><a data-track="whatsapp" target="_blank" rel="noopener" href="https://wa.me/919050994422">Message us on WhatsApp</a></div>
   <div><h3>We pick up from</h3><p id="ftowns"></p></div>
   <details id="privacy"><summary>Privacy policy</summary>
@@ -377,7 +423,7 @@ footer summary{font-size:17px}.big{font-size:28px;font-weight:750;text-decoratio
 </div></footer>
 <div class="bar"><a class="btn" data-track="call" href="tel:+919050994422">Call now</a><a class="btn" data-track="whatsapp" target="_blank" rel="noopener" href="https://wa.me/919050994422?text=Hello%2C%20I%20want%20to%20book%20a%20full%20tempo%20traveller.">WhatsApp</a></div>
 
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"TravelAgency","name":"Dimpy Tour & Travels","url":"https://dimpytravels.com","telephone":"+919050994422","address":{"@type":"PostalAddress","addressLocality":"Rewari","addressRegion":"Haryana","addressCountry":"IN"},"areaServed":["Rewari","Bhiwadi","Dharuhera","Bawal","Neemrana","Narnaul","Pataudi","Bilaspur","Tauru"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TravelAgency","name":"Dimpy Tour & Travels","url":"https://dimpytravels.com/","logo":"https://dimpytravels.com/favicon.png","image":"https://dimpytravels.com/share.jpg","hasMap":"https://www.google.com/maps?cid=7688702134609444081","telephone":"+919050994422","address":{"@type":"PostalAddress","addressLocality":"Rewari","addressRegion":"Haryana","addressCountry":"IN"},"areaServed":["Rewari","Bhiwadi","Dharuhera","Bawal","Neemrana","Narnaul","Pataudi","Bilaspur","Tauru"]}</script>
 <script>
 {
 /* ---------- SETTINGS: fill these in when Google Ads is ready ---------- */
